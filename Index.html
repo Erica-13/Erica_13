@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First Website</title>
+</head>
+<body>
+    <h1>Welcome to My First Website!</h1>
+    <p>I built this website with GitHub Codespaces.</p>
+
+    <button onclick="showFact()">Show Fun Fact</button>
+    <p id="fact"></p>
+
+    <script>
+        const facts = [
+            "Honey never spoils.",
+            "Octopuses have three hearts.",
+            "Bananas are berries.",
+            "The moon has moonquakes."
+        ];
+
+        function showFact() {
+            const random = Math.floor(Math.random() * facts.length);
+            document.getElementById("fact").innerHTML = facts[random];
+        }
+    </script>
+</body>
+</html>
